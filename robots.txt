@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://choobineh.ir/sitemap.xml

@@ -1,0 +1,14 @@
+{
+  "name": "choobineh-website",
+  "version": "1.0.0",
+  "description": "وب‌سایت استاتیک چوبینه — دکوراسیون داخلی و اجرای مصنوعات MDF",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "images:placeholders": "node generate-placeholders.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
