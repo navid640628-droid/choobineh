@@ -1,0 +1,11 @@
+node_modules
+.git
+.github
+.wrangler
+data
+build.js
+build-core.js
+generate-placeholders.js
+package.json
+package-lock.json
+README.md
